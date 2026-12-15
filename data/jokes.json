@@ -1,1 +1,183 @@
-{"collection":"Reagan Humor","jokes":[{"context":"Second debate with Walter Mondale, Kansas City","date":"1984-10-21","id":"youth-and-inexperience","source":"https://www.reaganfoundation.org/ronald-reagan/quotes/i-am-not-going-to-exploit-for-political-purposes-my","text":"I want you to know that also I will not make age an issue of this campaign. I am not going to exploit, for political purposes, my opponent's youth and inexperience.","theme":"age"},{"context":"White House Correspondents' Association Dinner","date":"1987","id":"carbon-date-me","source":"https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner","text":"When I go in for a physical now they no longer ask me how old I am, they just carbon date me.","theme":"age"},{"context":"White House Correspondents' Association Dinner","date":"1988-04-21","id":"wheel-invented","source":"https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-association-dinner","text":"Larry also said that preparing me for a press conference was like reinventing the wheel. It's not true. I was around when the wheel was invented, and it was easier.","theme":"age"},{"context":"White House Correspondents' Association Dinner","date":"1988-04-21","id":"short-attention-span","source":"https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-association-dinner","text":"Mike Deaver, in his book, said that I had a short attention span. Well, I was going to reply to that, but — oh, what the hell, let's move on to something else.","theme":"age"},{"context":"News conference, Chicago; the gag circulated before Reagan, who gave it this framing","date":"1986-08-12","id":"nine-most-terrifying-words","source":"https://www.reaganfoundation.org/ronald-reagan/quotes?category=Government","text":"The nine most terrifying words in the English language are: I'm from the government and I'm here to help.","theme":"government"},{"context":"Widely attributed Reagan staple","date":null,"id":"tax-regulate-subsidize","source":"https://www.inc.com/sims-wyeth/41-enduring-inspiring-quotes-from-the-great-communicator-and-some-funny-ones-too.html","text":"Government's view of the economy could be summed up in a few short phrases: If it moves, tax it. If it keeps moving, regulate it. And if it stops moving, subsidize it.","theme":"government"},{"context":"Widely attributed Reagan staple","date":null,"id":"recession-depression-recovery","source":"https://www.inc.com/sims-wyeth/41-enduring-inspiring-quotes-from-the-great-communicator-and-some-funny-ones-too.html","text":"Recession is when your neighbor loses his job. Depression is when you lose yours. And recovery is when Jimmy Carter loses his.","theme":"government"},{"context":"White House Correspondents Dinner","date":"1986-04-17","id":"kremlin-correspondents-dinner","source":"https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-dinner","text":"This is also the night of the Kremlin Correspondents Dinner in Moscow. That's when the members of the Soviet media gather to laugh at Gorbachev's jokes — or else.","theme":"press"},{"context":"White House Correspondents Dinner","date":"1986-04-17","id":"two-days-after-april-15","source":"https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-dinner","text":"There's nothing I like better than a challenge — like making people laugh just 2 days after April 15th.","theme":"press"},{"context":"White House Correspondents' Association Dinner","date":"1987","id":"kgb-listening-device","source":"https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner","text":"It's no secret that I wear a hearing aid. Well, just the other day, all of the sudden, it went haywire. We discovered the KGB had put a listening device in my listening device.","theme":"press"},{"context":"Nancy Reagan, asked by the President to say a few nice words to the press, White House Correspondents' Association Dinner","date":"1987","id":"nancy-im-thinking","source":"https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner","text":"I'm thinking. I'm thinking.","theme":"press"},{"context":"To the surgical team after the assassination attempt; exact wording varies by account","date":"1981-03-30","id":"hope-youre-all-republicans","source":"https://www.history.com/articles/ronald-reagan-attempted-assassination-john-hinckley-jodie-foster","text":"I hope you're all Republicans.","theme":"under-pressure"},{"context":"To Nancy Reagan at the hospital after the assassination attempt; borrowed from boxer Jack Dempsey","date":"1981-03-30","id":"honey-i-forgot-to-duck","source":"https://www.history.com/articles/ronald-reagan-attempted-assassination-john-hinckley-jodie-foster","text":"Honey, I forgot to duck.","theme":"under-pressure"},{"context":"Soviet joke Reagan collected and told to Gorbachev; retold many times","date":"1988-04-18","id":"soviet-oval-office","source":"https://www.reaganlibrary.gov/archives/speech/remarks-white-house-meeting-associated-general-contractors-america-0","text":"An American said he could walk into the Oval Office, pound the President's desk, and say, 'Mr. President, I don't like the way you're running our country!' The Russian said he could do that too: go into the Kremlin, pound the General Secretary's desk, and say, 'Mr. General Secretary, I don't like the way President Reagan's running his country!'","theme":"soviet-jokes"},{"context":"Soviet joke Reagan collected; he said he had not gotten around to telling this one to Gorbachev","date":"1988-04-18","id":"soviet-car-plumber","source":"https://www.reaganlibrary.gov/archives/speech/remarks-white-house-meeting-associated-general-contractors-america-0","text":"A Soviet citizen waited ten years and paid in advance for a car. Told to come back in ten years to take delivery, he asked: 'Morning or afternoon?' 'What difference does it make ten years from now?' 'Well, the plumber is coming in the morning.'","theme":"soviet-jokes"},{"context":"Soviet joke Reagan collected and told to Gorbachev","date":"1988-11-04","id":"soviet-gorbachev-driver","source":"https://www.reaganlibrary.gov/archives/speech/remarks-republican-campaign-rally-palos-hills-illinois","text":"Ordered to ticket any speeder, no matter who, a motorcycle cop chased a limousine and returned without giving a ticket. 'Who was it?' 'I couldn't recognize him, but his driver was Gorbachev.'","theme":"soviet-jokes"},{"context":"White House luncheon remarks","date":"1987-10-09","id":"lions-and-speeches","source":"https://www.reaganlibrary.gov/archives/speech/remarks-white-house-luncheon-members-volunteer-international-council-united-states","text":"A prisoner in the Colosseum whispered to the lions and they lay down. Caesar asked what he had said. 'I just told them that after they ate, there'd be speeches.'","theme":"stories"}],"note":"Short entries only. Longer stories and full context are in ../collection/. Source URLs are in ../SOURCES.md.","started":"2026-12-14"}
+{
+  "collection": "Reagan Humor",
+  "jokes": [
+    {
+      "context": "Second debate with Walter Mondale, Kansas City",
+      "date": "1984-10-21",
+      "id": "youth-and-inexperience",
+      "source": "https://www.reaganfoundation.org/ronald-reagan/quotes/i-am-not-going-to-exploit-for-political-purposes-my",
+      "text": "I want you to know that also I will not make age an issue of this campaign. I am not going to exploit, for political purposes, my opponent's youth and inexperience.",
+      "theme": "age"
+    },
+    {
+      "context": "White House Correspondents' Association Dinner",
+      "date": "1987",
+      "id": "carbon-date-me",
+      "source": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner",
+      "text": "When I go in for a physical now they no longer ask me how old I am, they just carbon date me.",
+      "theme": "age"
+    },
+    {
+      "context": "White House Correspondents' Association Dinner",
+      "date": "1988-04-21",
+      "id": "wheel-invented",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-association-dinner",
+      "text": "Larry also said that preparing me for a press conference was like reinventing the wheel. It's not true. I was around when the wheel was invented, and it was easier.",
+      "theme": "age"
+    },
+    {
+      "context": "White House Correspondents' Association Dinner",
+      "date": "1988-04-21",
+      "id": "short-attention-span",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-association-dinner",
+      "text": "Mike Deaver, in his book, said that I had a short attention span. Well, I was going to reply to that, but — oh, what the hell, let's move on to something else.",
+      "theme": "age"
+    },
+    {
+      "context": "News conference, Chicago; the gag circulated before Reagan, who gave it this framing",
+      "date": "1986-08-12",
+      "id": "nine-most-terrifying-words",
+      "source": "https://www.reaganfoundation.org/ronald-reagan/quotes?category=Government",
+      "text": "The nine most terrifying words in the English language are: I'm from the government and I'm here to help.",
+      "theme": "government"
+    },
+    {
+      "context": "Widely attributed Reagan staple",
+      "date": null,
+      "id": "tax-regulate-subsidize",
+      "source": "https://www.inc.com/sims-wyeth/41-enduring-inspiring-quotes-from-the-great-communicator-and-some-funny-ones-too.html",
+      "text": "Government's view of the economy could be summed up in a few short phrases: If it moves, tax it. If it keeps moving, regulate it. And if it stops moving, subsidize it.",
+      "theme": "government"
+    },
+    {
+      "context": "Widely attributed Reagan staple",
+      "date": null,
+      "id": "recession-depression-recovery",
+      "source": "https://www.inc.com/sims-wyeth/41-enduring-inspiring-quotes-from-the-great-communicator-and-some-funny-ones-too.html",
+      "text": "Recession is when your neighbor loses his job. Depression is when you lose yours. And recovery is when Jimmy Carter loses his.",
+      "theme": "government"
+    },
+    {
+      "context": "White House Correspondents Dinner",
+      "date": "1986-04-17",
+      "id": "kremlin-correspondents-dinner",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-dinner",
+      "text": "This is also the night of the Kremlin Correspondents Dinner in Moscow. That's when the members of the Soviet media gather to laugh at Gorbachev's jokes — or else.",
+      "theme": "press"
+    },
+    {
+      "context": "White House Correspondents Dinner",
+      "date": "1986-04-17",
+      "id": "two-days-after-april-15",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-annual-white-house-correspondents-dinner",
+      "text": "There's nothing I like better than a challenge — like making people laugh just 2 days after April 15th.",
+      "theme": "press"
+    },
+    {
+      "context": "White House Correspondents' Association Dinner",
+      "date": "1987",
+      "id": "kgb-listening-device",
+      "source": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner",
+      "text": "It's no secret that I wear a hearing aid. Well, just the other day, all of the sudden, it went haywire. We discovered the KGB had put a listening device in my listening device.",
+      "theme": "press"
+    },
+    {
+      "context": "Nancy Reagan, asked by the President to say a few nice words to the press, White House Correspondents' Association Dinner",
+      "date": "1987",
+      "id": "nancy-im-thinking",
+      "source": "https://www.presidency.ucsb.edu/documents/remarks-the-white-house-correspondents-association-annual-dinner",
+      "text": "I'm thinking. I'm thinking.",
+      "theme": "press"
+    },
+    {
+      "context": "To the surgical team after the assassination attempt; exact wording varies by account",
+      "date": "1981-03-30",
+      "id": "hope-youre-all-republicans",
+      "source": "https://www.history.com/articles/ronald-reagan-attempted-assassination-john-hinckley-jodie-foster",
+      "text": "I hope you're all Republicans.",
+      "theme": "under-pressure"
+    },
+    {
+      "context": "To Nancy Reagan at the hospital after the assassination attempt; borrowed from boxer Jack Dempsey",
+      "date": "1981-03-30",
+      "id": "honey-i-forgot-to-duck",
+      "source": "https://www.history.com/articles/ronald-reagan-attempted-assassination-john-hinckley-jodie-foster",
+      "text": "Honey, I forgot to duck.",
+      "theme": "under-pressure"
+    },
+    {
+      "context": "Soviet joke Reagan collected and told to Gorbachev; retold many times",
+      "date": "1988-04-18",
+      "id": "soviet-oval-office",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-white-house-meeting-associated-general-contractors-america-0",
+      "text": "An American said he could walk into the Oval Office, pound the President's desk, and say, 'Mr. President, I don't like the way you're running our country!' The Russian said he could do that too: go into the Kremlin, pound the General Secretary's desk, and say, 'Mr. General Secretary, I don't like the way President Reagan's running his country!'",
+      "theme": "soviet-jokes"
+    },
+    {
+      "context": "Soviet joke Reagan collected; he said he had not gotten around to telling this one to Gorbachev",
+      "date": "1988-04-18",
+      "id": "soviet-car-plumber",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-white-house-meeting-associated-general-contractors-america-0",
+      "text": "A Soviet citizen waited ten years and paid in advance for a car. Told to come back in ten years to take delivery, he asked: 'Morning or afternoon?' 'What difference does it make ten years from now?' 'Well, the plumber is coming in the morning.'",
+      "theme": "soviet-jokes"
+    },
+    {
+      "context": "Soviet joke Reagan collected and told to Gorbachev",
+      "date": "1988-11-04",
+      "id": "soviet-gorbachev-driver",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-republican-campaign-rally-palos-hills-illinois",
+      "text": "Ordered to ticket any speeder, no matter who, a motorcycle cop chased a limousine and returned without giving a ticket. 'Who was it?' 'I couldn't recognize him, but his driver was Gorbachev.'",
+      "theme": "soviet-jokes"
+    },
+    {
+      "context": "White House luncheon remarks",
+      "date": "1987-10-09",
+      "id": "lions-and-speeches",
+      "source": "https://www.reaganlibrary.gov/archives/speech/remarks-white-house-luncheon-members-volunteer-international-council-united-states",
+      "text": "A prisoner in the Colosseum whispered to the lions and they lay down. Caesar asked what he had said. 'I just told them that after they ate, there'd be speeches.'",
+      "theme": "stories"
+    },
+    {
+      "id": "day-without-novak",
+      "text": "He's my favorite. A day without Novak is like a day without darkness.",
+      "theme": "press",
+      "date": "1985-04-27",
+      "context": "White House Correspondents' Dinner, on columnist Bob Novak; from Reagan's prepared remarks",
+      "source": "http://reaganlibrary.gov/sites/default/files/2026-01/40-744-5752775-019-007-2025.pdf"
+    },
+    {
+      "id": "benefit-of-the-doubt",
+      "text": "I called up the New York Times and said, 'Fellas, can't you for once give me the benefit of the doubt?' Next day there was an editorial headlined, 'We doubt he's of any benefit.'",
+      "theme": "press",
+      "date": "1985-04-27",
+      "context": "White House Correspondents' Dinner; from Reagan's prepared remarks",
+      "source": "http://reaganlibrary.gov/sites/default/files/2026-01/40-744-5752775-019-007-2025.pdf"
+    },
+    {
+      "id": "no-answers",
+      "text": "Photo ops are changing. The old Deaver rule was: No questions. The new Buchanan rule is: No answers.",
+      "theme": "press",
+      "date": "1985-04-27",
+      "context": "White House Correspondents' Dinner; from Reagan's prepared remarks",
+      "source": "http://reaganlibrary.gov/sites/default/files/2026-01/40-744-5752775-019-007-2025.pdf"
+    },
+    {
+      "id": "sleep-late",
+      "text": "For you folks on the beat tomorrow — sleep late. I'm going to.",
+      "theme": "press",
+      "date": "1985-04-27",
+      "context": "Closing line, White House Correspondents' Dinner; from Reagan's prepared remarks",
+      "source": "http://reaganlibrary.gov/sites/default/files/2026-01/40-744-5752775-019-007-2025.pdf"
+    },
+    {
+      "id": "rain-check-1983",
+      "text": "If you'll forgive us, I'll keep my script, and I hope you'll give us a rain check, and it'll still be appropriate next year.",
+      "theme": "press",
+      "date": "1983-04-23",
+      "context": "White House Correspondents' Dinner; Reagan set his humorous script aside after receiving the remains of Americans killed in the Beirut embassy bombing",
+      "source": "https://accessnorthga.com/ap_article/correspondents-dinners-biggest-moments-involve-laughs-cringing-and-high-stakes-politics"
+    }
+  ],
+  "note": "Short entries only. Longer stories and full context are in ../collection/. Source URLs are in ../SOURCES.md.",
+  "started": "2026-12-14"
+}

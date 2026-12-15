@@ -12,7 +12,9 @@ Started: 2026-12-14
 - `collection/02-soviet-jokes.md` — the Soviet jokes Reagan collected and
   retold in 1987–1988, including the ones he told Gorbachev
 - `collection/03-white-house-correspondents-dinners.md` — selected jokes
-  from his White House Correspondents' Dinner remarks (1984, 1986, 1987, 1988)
+  from his White House Correspondents' Dinner remarks, 1982–1988
+  (including the 1983 "rain check" and a note on the untranscribed
+  1982 dinner)
 - `collection/04-stories-and-anecdotes.md` — longer stories and the
   note-card system behind the humor
 - `data/jokes.json` — a structured version of the short entries, for
@@ -42,7 +44,7 @@ Started: 2026-12-14
 
 ## Possible expansions
 
-- The 1982, 1983, and 1985 Correspondents' Dinners
+- Transcribe the 1982 Correspondents' Dinner audio (Reagan Library tape PP0928)
 - Gridiron Club remarks
 - A Chinese translation pass
 - Audio/video links for the best deliveries

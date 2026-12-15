@@ -1,13 +1,52 @@
 # White House Correspondents' Dinners
 
-Reagan spoke at the White House Correspondents' Dinner seven of his
-eight years in office (he missed 1981 while recovering from the
-assassination attempt). These evenings are the richest single source
-of his prepared humor: self-deprecation about age, teasing the
-press, and needling Congress and his opponents.
+Reagan addressed the White House Correspondents' Dinner every year
+of his presidency. In 1981, recovering from the assassination
+attempt, he phoned in from Camp David; from 1982 to 1988 he attended
+in person. These evenings are the richest single source of his
+prepared humor: self-deprecation about age, teasing the press, and
+needling Congress and his opponents.
 
-Selected jokes below, from official transcripts. Full transcripts
-are linked in `../SOURCES.md`.
+Selected jokes below, from official transcripts where they exist.
+Two of these years need a caveat, noted in their sections: in 1983
+Reagan set his humorous script aside, and for 1982 no transcript
+was published in the Public Papers. Sources are linked in
+`../SOURCES.md`.
+
+## April 24, 1982
+
+Washington Hilton Hotel; Tom DeFrank of *Newsweek* was the incoming
+WHCA president. This is the one dinner in the run with no published
+transcript: the Public Papers for April 24, 1982 contain only that
+day's radio address and a statement on the death of Rep. John
+Ashbrook. Reagan's prepared text survives in the Presidential
+Handwriting File (Series III: Presidential Speeches, Box 4,
+Folder 68), which the Reagan Library lists as open for research but
+not digitized, and the evening's audio is preserved as tape PP0928
+(32:51) in the Library's WHCA Presidential Audio Collection.
+
+No jokes are quoted for 1982 here yet, rather than reconstruct them
+from memory or secondary retellings. Transcribing tape PP0928 is
+the obvious next step for this file.
+
+## April 23, 1983 — the rain check
+
+The year Reagan did not tell the jokes. Comedian Mark Russell
+performed, but when Reagan's turn came he set his humorous script
+aside: earlier that day he had made what he called "a sad journey"
+to Andrews Air Force Base to receive the remains of the Americans
+killed in the April 18 bombing of the U.S. Embassy in Beirut.
+
+- "I realize the original plan was that I would, in a sense, sing
+  for my supper. In fact, I was prepared, not really to sing, but
+  to do what you expected."
+- "If you'll forgive us, I'll keep my script, and I hope you'll
+  give us a rain check, and it'll still be appropriate next year."
+
+He was back the following April with a full set (below). The
+evening's audio is tape PP1740 in the Reagan Library's WHCA
+Presidential Audio Collection; the quotes above are as reported by
+the Associated Press.
 
 ## April 13, 1984
 
@@ -50,6 +89,55 @@ are linked in `../SOURCES.md`.
   he sent me a whole case of Girl Scout cookies… He said, 'They
   taste better if you eat them with your eyes shut.'"
 
+## April 27, 1985
+
+Mort Sahl was the featured entertainer. Reagan wrote in his diary
+that night: "I had some good material & was well received." No
+transcript was published in the Public Papers, so the jokes below
+are from his prepared remarks (draft dated April 26, 1985, by
+Fitzwater/Gamble/Noonan, in the Presidential Handwriting File,
+Folder 351) and may differ slightly from the delivery.
+
+- "I should start off by warning you: If you thought my jokes were
+  bad at the Gridiron — you ain't seen nothin' yet!"
+- "I like to begin each day by listening to Larry Speakes' 9:15
+  briefing. That's where I got tonight's material."
+- On the front row at those briefings: "That's $2 million worth of
+  talent. And some of my best ideas come from their questions."
+- "Just the other day, I heard Bob Novak down in the press room.
+  He's my favorite. A day without Novak is like a day without
+  darkness."
+- On Pat Buchanan giving the White House a more conservative voice:
+  "I used to be able to read the leaks in the Washington Post. Now,
+  I have to read Human Events."
+- "Don Regan wanted to cheer me up today. He said, 'Tonight you're
+  going to address the group that accurately and competently
+  reports on the Washington scene.' I said, 'That's funny, I
+  thought I was addressing the White House Correspondents.'"
+- "I want to thank Lou Cannon for lending me this beautiful tux
+  with the target painted on the back."
+- "It's my job to solve all the country's problems, and it's your
+  job to make sure no one finds out about it."
+- "I called up the New York Times and said, 'Fellas, can't you for
+  once give me the benefit of the doubt?' Next day there was an
+  editorial headlined, 'We doubt he's of any benefit.'"
+- "It's true that I'm wearing hearing aids now, and it's made a
+  big difference. I can actually hear the sound of the helicopter
+  over the roar of Sam Donaldson."
+- "Photo ops are changing. The old Deaver rule was: No questions.
+  The new Buchanan rule is: No answers."
+- On UPI's financial trouble, calling about a $4,000 bill: "The
+  tape-recorded voice of Helen Thomas came on the line. It said,
+  'If this is Amin Gemayel, come on over. If this is Dick Darman,
+  I already interviewed you ten times this year.'"
+- "Just last week I went to the circus. When I was under the big
+  top, all I heard was, 'Buy me popcorn, buy me candy, buy me a
+  coke.' That's the last time I take the Cabinet to the circus."
+- "I'll never forget when I went to my first circus. I knew
+  Ringling when he didn't even have a brother."
+- Closing: "For you folks on the beat tomorrow — sleep late. I'm
+  going to."
+
 ## April 17, 1986
 
 - "This is also the night of the Kremlin Correspondents Dinner in
@@ -88,7 +176,7 @@ are linked in `../SOURCES.md`.
   what's the fuss? A lot of things go over their heads."
 - On Dick Cavett: "He was once the centerfold for Reader's Digest."
 
-## 1987
+## April 22, 1987
 
 - To outgoing WHCA president Bill Plante: "Here we are, Bill, both
   outgoing presidents… I hope you won't mind if I come around later

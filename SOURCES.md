@@ -90,10 +90,41 @@ famous lines and for leads.
   https://www.heritage.org/conservatism/commentary/what-made-reagan-truly-great-communicator
   https://www.kirkusreviews.com/news-and-features/articles/5-minutes-books-ronald-reagans-notes/
 
+## Correspondents' Dinners, 1982 / 1983 / 1985 (added 2026-12-14)
+
+- April 24, 1982 — no Public Papers transcript. Reagan Library audio
+  item, tape PP0928 (32:51), Washington Hilton Hotel:
+  https://www.reaganlibrary.gov/archives/audio/remarks-president-reagan-white-house-correspondents-annual-dinner-washington-hilton
+  Prepared text in the Presidential Handwriting File, Series III:
+  Presidential Speeches, Box 4, Folder 68 (open, not digitized),
+  per the finding aid:
+  https://www.reaganlibrary.gov/public/finding_aids_pdfs/219743.pdf?VersionId=H8.uZtbBio53CZtgNB.4HJJoajC7I21A
+- April 23, 1983 — Reagan set his humorous script aside after
+  receiving the remains of the Americans killed in the April 18
+  Beirut embassy bombing. Quotes as reported by the Associated
+  Press (syndicated):
+  https://accessnorthga.com/ap_article/correspondents-dinners-biggest-moments-involve-laughs-cringing-and-high-stakes-politics
+  Reagan Library audio item, tape PP1740:
+  https://www.reaganlibrary.gov/archives/audio/remarks-president-reagan-during-annual-dinner-white-house-correspondents-association
+  Presidential Briefing Papers for April 23, 1983 (schedule: Mark
+  Russell performs, Gerstenzang introduces the President):
+  https://www.reaganlibrary.gov/public/digitallibrary/smof/president/presidentialbriefingpapers/box-029/40-439-5730647-029-008-2016.pdf
+- April 27, 1985 — prepared remarks (Fitzwater/Gamble/Noonan draft,
+  April 26, 1985) in the Presidential Handwriting File, Folder 351
+  (04/26/1985–04/29/1985), Box 19:
+  http://reaganlibrary.gov/sites/default/files/2026-01/40-744-5752775-019-007-2025.pdf
+  Reagan's diary entry for April 27, 1985 (Mort Sahl entertained;
+  "I had some good material & was well received"):
+  https://www.reaganfoundation.org/ronald-reagan/white-house-diaries/on-this-day/diary-day-0427/diary-entry-04271985
+
 ## Notes
 
 - Reagan retold jokes with small variations. Where versions differ,
   this collection follows an official transcript and links the others.
+- The 1985 dinner jokes are quoted from Reagan's prepared remarks,
+  not a delivery transcript, and may differ slightly from what he
+  said. The 1982 dinner is not quoted at all yet: its only records
+  found are the audio tape and an undigitized draft (see above).
 - The hospital line after the March 30, 1981 assassination attempt
   is reported in slightly different wordings ("I hope you're a
   Republican" / "I hope you're all Republicans"); both are noted.

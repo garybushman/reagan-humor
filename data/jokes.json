@@ -200,6 +200,38 @@
       "date": "1983-04-23",
       "context": "White House Correspondents' Dinner; Reagan set his humorous script aside after receiving the remains of Americans killed in the Beirut embassy bombing",
       "source": "https://accessnorthga.com/ap_article/correspondents-dinners-biggest-moments-involve-laughs-cringing-and-high-stakes-politics"
+    },
+    {
+      "id": "kittens-eyes-open",
+      "text": "Wait a minute, kid. You were selling these kittens the last time as Democrat kittens. How come they're Republican kittens now? Because now they got their eyes open.",
+      "theme": "democrats",
+      "date": null,
+      "context": "YouTube Shorts clip; transcript from auto-captions",
+      "source": "https://www.youtube.com/watch?v=l13fJiZZOVE"
+    },
+    {
+      "id": "blame-was-a-democrat",
+      "text": "Does any of the blame belong to you? Yes, because for many years I was a Democrat.",
+      "theme": "democrats",
+      "date": null,
+      "context": "Press conference exchange on the recession; YouTube Shorts clip, transcript from auto-captions",
+      "source": "https://www.youtube.com/watch?v=RRUbwnkEPqc"
+    },
+    {
+      "id": "whats-meat-whats-bark",
+      "text": "The American dog said, 'You bark long enough and somebody comes along and gives you some meat.' The Polish dog said, 'What's meat?' The Russian dog says, 'What's bark?'",
+      "theme": "soviet-jokes",
+      "date": null,
+      "context": "Three-dogs joke; YouTube Shorts clip, transcript from auto-captions",
+      "source": "https://www.youtube.com/watch?v=hd2-CBGOZag"
+    },
+    {
+      "id": "no-potatoes",
+      "text": "If we could put the potatoes in one pile, they would reach the foot of God. This is the Soviet Union. There is no God. That's all right. There are no potatoes.",
+      "theme": "soviet-jokes",
+      "date": null,
+      "context": "Collective-farm joke; YouTube Shorts clip, transcript from auto-captions",
+      "source": "https://www.youtube.com/watch?v=GSbe87Y65ls"
     }
   ],
   "note": "Short entries only. Longer stories and full context are in ../collection/. Source URLs are in ../SOURCES.md.",

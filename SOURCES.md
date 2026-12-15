@@ -124,6 +124,40 @@ famous lines and for leads.
   "I had some good material & was well received"):
   https://www.reaganfoundation.org/ronald-reagan/white-house-diaries/on-this-day/diary-day-0427/diary-entry-04271985
 
+## YouTube Shorts (added 2026-12-14)
+
+Transcripts in `collection/05-youtube-shorts.md` were pulled with
+yt-dlp from the auto-generated English captions of these videos,
+then cleaned up. View counts as of 2026-12-14.
+
+- Kitten joke — Dwayne Bohac
+  https://www.youtube.com/watch?v=l13fJiZZOVE
+- "For many years I was a Democrat" — Fernando Henrique (2.2M views)
+  https://www.youtube.com/watch?v=RRUbwnkEPqc
+- Republican speech from a Democratic platform — Winston Blair
+  (5.1M views)
+  https://www.youtube.com/watch?v=QK3Eo9cScEQ
+- Three dogs — Reagan R
+  https://www.youtube.com/watch?v=hd2-CBGOZag
+- Three-legged chicken — Winston Blair (2.1M views)
+  https://www.youtube.com/watch?v=i3kpYiWdVWY
+- The fourth wedding — Gregg
+  https://www.youtube.com/watch?v=Q43qJpHeNJk
+- "How are you feeling?" — Winston Blair
+  https://www.youtube.com/watch?v=_5XcwShakds
+- "When the Lord was doing it by himself" — Reagan R
+  https://www.youtube.com/watch?v=kqN1AN1kdbs
+- "There are no potatoes" — ThunderAppeal
+  https://www.youtube.com/watch?v=GSbe87Y65ls
+- The curfew — Levan Ramishvili
+  https://www.youtube.com/watch?v=XjVU6fbu7Q8
+- Oval Office joke (Shorts version) — Levan Ramishvili
+  https://www.youtube.com/watch?v=9qh-1_tXeuQ
+- Car/plumber joke (Shorts version) — Reagan R
+  https://www.youtube.com/watch?v=CLW7r4o2_Ow
+- Gorbachev-driver joke (Shorts version) — FreePropaganda
+  https://www.youtube.com/watch?v=QQh6q9gNCIQ
+
 ## Notes
 
 - Reagan retold jokes with small variations. Where versions differ,
@@ -133,6 +167,10 @@ famous lines and for leads.
   said. The 1982 dinner is quoted from a machine transcription of
   the audio tape, checked against the recording; minor wording
   errors are possible.
+- YouTube auto-captions are imperfect; the Shorts transcripts were
+  cleaned for punctuation and obvious caption errors, but small
+  wording differences from the delivery are possible. Where an
+  official transcript exists (the Soviet jokes), it governs.
 - The hospital line after the March 30, 1981 assassination attempt
   is reported in slightly different wordings ("I hope you're a
   Republican" / "I hope you're all Republicans"); both are noted.

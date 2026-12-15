@@ -16,6 +16,9 @@ Started: 2026-12-14
   (including the 1983 "rain check")
 - `collection/04-stories-and-anecdotes.md` — longer stories and the
   note-card system behind the humor
+- `collection/05-youtube-shorts.md` — transcripts of Reagan joke
+  clips circulating as YouTube Shorts, pulled from auto-captions
+  with yt-dlp and cleaned up, each linked to its source video
 - `transcripts/1982-correspondents-dinner-reagan-remarks.md` — full
   text of Reagan's 1982 dinner remarks, transcribed from the Reagan
   Library audio (tape PP0928); no official transcript was published

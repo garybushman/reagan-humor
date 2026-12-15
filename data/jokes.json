@@ -2,6 +2,30 @@
   "collection": "Reagan Humor",
   "jokes": [
     {
+      "id": "asking-your-horse",
+      "text": "Helen Thomas started to ask a question. I said, 'Helen, I can't answer. It's a photo opportunity.' She said, 'I wasn't talking to you. I was asking your horse.'",
+      "theme": "press",
+      "date": "1982-04-24",
+      "context": "White House Correspondents' Dinner; transcribed from Reagan Library audio tape PP0928",
+      "source": "https://catalog.archives.gov/id/161344990"
+    },
+    {
+      "id": "poise-owl",
+      "text": "Poise — that's looking like an owl when you behave like a jackass.",
+      "theme": "press",
+      "date": "1982-04-24",
+      "context": "White House Correspondents' Dinner; transcribed from Reagan Library audio tape PP0928",
+      "source": "https://catalog.archives.gov/id/161344990"
+    },
+    {
+      "id": "aggravating-never-unloved",
+      "text": "The White House press corps is part of the family. Like family members, you're aggravating at times, but you're never unloved.",
+      "theme": "press",
+      "date": "1982-04-24",
+      "context": "Closing, White House Correspondents' Dinner; transcribed from Reagan Library audio tape PP0928",
+      "source": "https://catalog.archives.gov/id/161344990"
+    },
+    {
       "context": "Second debate with Walter Mondale, Kansas City",
       "date": "1984-10-21",
       "id": "youth-and-inexperience",

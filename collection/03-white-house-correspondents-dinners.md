@@ -8,26 +8,77 @@ prepared humor: self-deprecation about age, teasing the press, and
 needling Congress and his opponents.
 
 Selected jokes below, from official transcripts where they exist.
-Two of these years need a caveat, noted in their sections: in 1983
-Reagan set his humorous script aside, and for 1982 no transcript
-was published in the Public Papers. Sources are linked in
-`../SOURCES.md`.
+One year needs a caveat, noted in its section: in 1983 Reagan set
+his humorous script aside. The 1982 remarks were never published
+in the Public Papers and are quoted from a transcription of the
+Reagan Library audio (tape PP0928; full text in
+`../transcripts/1982-correspondents-dinner-reagan-remarks.md`).
+Sources are linked in `../SOURCES.md`.
 
 ## April 24, 1982
 
-Washington Hilton Hotel; Tom DeFrank of *Newsweek* was the incoming
-WHCA president. This is the one dinner in the run with no published
-transcript: the Public Papers for April 24, 1982 contain only that
-day's radio address and a statement on the death of Rep. John
-Ashbrook. Reagan's prepared text survives in the Presidential
-Handwriting File (Series III: Presidential Speeches, Box 4,
-Folder 68), which the Reagan Library lists as open for research but
-not digitized, and the evening's audio is preserved as tape PP0928
-(32:51) in the Library's WHCA Presidential Audio Collection.
+Washington Hilton Hotel; Clifford Evans was the outgoing WHCA
+president, Tom DeFrank the incoming. DeFrank had just told Reagan
+the evening was "just a photo opportunity, so you can't ask us any
+questions" — the networks' cameras had been kept out. No transcript
+was published in the Public Papers; these lines are transcribed
+from the Reagan Library audio, tape PP0928.
 
-No jokes are quoted for 1982 here yet, rather than reconstruct them
-from memory or secondary retellings. Transcribing tape PP0928 is
-the obvious next step for this file.
+- "Having been told that this is a photo opportunity, I don't have
+  anything to say. Presidents, incoming and outgoing, and one
+  that's stuck here."
+- "Up at the ranch we had [a photo opportunity] one day, and Helen
+  Thomas started to ask a question. I said, 'Helen, I can't answer.
+  It's a photo opportunity.' She said, 'I wasn't talking to you. I
+  was asking your horse.'"
+- "You don't know how happy we are to see all of you here tonight,
+  because while you're here, you can't be listening to any of those
+  unnamed authoritative sources in the White House."
+- "Since this administration is determined to be open and above
+  board, I want you to know that we are installing a tape system in
+  the Oval Office — adhesive tape, right across the mouth. I
+  thought of that one day when Sam Donaldson was asking me a
+  question."
+- On the threat of nuclear holocaust: "I can assure you we've
+  thought of that. We're putting in smoke alarms."
+- "These 15 months have been something of a learning experience…
+  I learned that if at first you don't succeed, you get a hell of a
+  lot of advice. And also I learned that if you're arguing with
+  someone stupid, just make sure he isn't doing the same thing."
+- "I've also learned how important poise is in Washington. Poise —
+  that's looking like an owl when you behave like a jackass."
+- "Influence is what you think you have until you try to use it."
+  On Lyn Nofziger, called an influence peddler on *60 Minutes*:
+  "That's ridiculous. Lyn just dresses like a peddler."
+- "Jim Watt has just declared that the Grand Canyon is not a
+  natural wonder. It's something we inherited from the Democrats
+  as a result of one of their land erosion programs."
+- On Secretary of State Al Haig's Falklands shuttle diplomacy:
+  "Finally he got back here to Andrews Air Force Base just the
+  other night, and the jet lag and all of that had gotten to him.
+  He got off the plane, shook hands with his wife, and kissed Bill
+  Clark."
+- On the drop in inflation: "I cannot tell a lie. We did it with
+  our little meat cleaver. But if you don't laugh better than
+  that, I'll break a dish."
+- "The food on your plate tonight only cost eighty-nine and
+  three-quarters cents. That's not true. I just said that to see
+  how many of you rushed to the kitchen to check me out on the
+  figures."
+- On his daughter Maureen's run for office in California: "Some of
+  the people have said that her name will be a handicap, and I
+  don't see why. I think Maureen is a pretty name."
+- "I hope that Leonid Brezhnev can come to New York in June. I
+  want him to see our free press in action… They can't take pot
+  shots, writing insulting stories about him when he takes a day
+  off to go swimming. You know, on the other hand, there's
+  something to be said for a controlled press."
+- "You keep on seeking the truth, and I'll keep on telling it,
+  even though you don't often recognize it when you hear it."
+- Closing: "The White House press corps is part of the family.
+  Like family members, you're aggravating at times, but you're
+  never unloved… Thank you very much for letting us attend. We
+  were ready to call on a telephone if you wouldn't let us in."
 
 ## April 23, 1983 — the rain check
 

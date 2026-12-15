@@ -95,6 +95,13 @@ famous lines and for leads.
 - April 24, 1982 — no Public Papers transcript. Reagan Library audio
   item, tape PP0928 (32:51), Washington Hilton Hotel:
   https://www.reaganlibrary.gov/archives/audio/remarks-president-reagan-white-house-correspondents-annual-dinner-washington-hilton
+  National Archives Catalog record 161344990, with the downloadable
+  MP3 (PP928.mp3):
+  https://catalog.archives.gov/id/161344990
+  https://catalog.archives.gov/medialz/presidential-libraries/reagan/rr-whca/5730597/PP928.mp3
+  Reagan's remarks (24:27–31:27 of the recording) were transcribed
+  from that audio on 2026-12-14; see
+  `transcripts/1982-correspondents-dinner-reagan-remarks.md`.
   Prepared text in the Presidential Handwriting File, Series III:
   Presidential Speeches, Box 4, Folder 68 (open, not digitized),
   per the finding aid:
@@ -123,8 +130,9 @@ famous lines and for leads.
   this collection follows an official transcript and links the others.
 - The 1985 dinner jokes are quoted from Reagan's prepared remarks,
   not a delivery transcript, and may differ slightly from what he
-  said. The 1982 dinner is not quoted at all yet: its only records
-  found are the audio tape and an undigitized draft (see above).
+  said. The 1982 dinner is quoted from a machine transcription of
+  the audio tape, checked against the recording; minor wording
+  errors are possible.
 - The hospital line after the March 30, 1981 assassination attempt
   is reported in slightly different wordings ("I hope you're a
   Republican" / "I hope you're all Republicans"); both are noted.

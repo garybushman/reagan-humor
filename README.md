@@ -13,10 +13,12 @@ Started: 2026-12-14
   retold in 1987–1988, including the ones he told Gorbachev
 - `collection/03-white-house-correspondents-dinners.md` — selected jokes
   from his White House Correspondents' Dinner remarks, 1982–1988
-  (including the 1983 "rain check" and a note on the untranscribed
-  1982 dinner)
+  (including the 1983 "rain check")
 - `collection/04-stories-and-anecdotes.md` — longer stories and the
   note-card system behind the humor
+- `transcripts/1982-correspondents-dinner-reagan-remarks.md` — full
+  text of Reagan's 1982 dinner remarks, transcribed from the Reagan
+  Library audio (tape PP0928); no official transcript was published
 - `data/jokes.json` — a structured version of the short entries, for
   reuse in a website, podcast, or quote-of-the-day tool
 - `SOURCES.md` — every source consulted, with URLs and notes on what
@@ -44,7 +46,6 @@ Started: 2026-12-14
 
 ## Possible expansions
 
-- Transcribe the 1982 Correspondents' Dinner audio (Reagan Library tape PP0928)
 - Gridiron Club remarks
 - A Chinese translation pass
 - Audio/video links for the best deliveries
